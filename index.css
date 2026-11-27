@@ -1,0 +1,57 @@
+:root {
+  --bg-void: #05070b;
+  --surface-dock: rgba(11, 15, 23, 0.9);
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --accent-local: #38bdf8;
+  --accent-remote: #a78bfa;
+  --accent-peak: #f59e0b;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-void);
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+canvas {
+  display: block;
+}
+
+.input_video {
+  display: none;
+}
+
+/* Subtle custom scrollbar for Metaprompt Studio */
+.studio-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 9999px;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.35);
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <title>Remix Neural Singularity version 2</title>
+    <meta
+      name="description"
+      content="A multi-window generative art experiment. The visualization spans across multiple browser windows, creating a shared coordinate space where particles and geometry flow seamlessly across screens."
+    />
+    <meta property="og:title" content="Remix Neural Singularity version 2" />
+    <meta
+      property="og:description"
+      content="A multi-window generative art experiment with GPGPU curl-noise particles, raymarched liquid glass, and multi-modal spatial tracking."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- MediaPipe Dependencies (Pinned Versions) -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3.1632433604/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh@0.4.1633559619/face_mesh.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1646424915/hands.js" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Syne:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body class="bg-[#05070B] text-slate-100 antialiased overflow-hidden">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
